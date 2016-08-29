@@ -1,6 +1,10 @@
 # Royal Guard
 _Ultimate defensive unit_
 ***
+## Move
+| Free | 4 units
+| ---- | ----
+
 ## Weapon
 | Name | Rank
 | ---- | ----
