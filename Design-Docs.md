@@ -1,1 +1,1 @@
-[Classes](Design:-Classes)
+[[Classes|Design:-Classes]]
