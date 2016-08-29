@@ -1,3 +1,11 @@
-Sword Skills:
+Classes: [[Warrior|[Design] Class: Warrior]], 
 
-[[Bash|[Design] Skill: Bash]]
+[[Sword|[Design] Weapons#sword]] Skills: [[Bash|[Design] Skill: Bash]]
+
+[[Daggers|[Design] Weapons#daggers]] Skills:
+
+[[Spear|[Design] Weapons#spear]] Skills:
+
+[[Bow|[Design] Weapons#bow]] Skills:
+
+[[Crossbow|[Design] Weapons#crossbow]] Skills:
