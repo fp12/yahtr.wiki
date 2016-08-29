@@ -7,17 +7,17 @@ Also, same ranks in this table doesn't mean classes should have the same skills 
 
 > **5** Ranks: S > A > B > C > D
 
-Units | [[Move|Design:-Combat-Concepts#move]] | [[Shield|Design:-Combat-Concepts#shield]] | [[Single Hit|Design:-Combat-Concepts#single-hit]] | [[Multi Hits|Design:-Combat-Concepts#multi-hits]] | [[Heal|Design:-Combat-Concepts#heal]]
+Units | [[Move|[Design]-Combat-Concepts#move]] | [[Shield|[Design]-Combat-Concepts#shield]] | [[Single Hit|[Design]-Combat-Concepts#single-hit]] | [[Multi Hits|[Design]-Combat-Concepts#multi-hits]] | [[Heal|[Design]-Combat-Concepts#heal]]
 ----- | ---- | ------ | ---------- | ---------- | ---- 
-Warrior | C | B | S
-Guard | D | A | B
-Royal Guard | D | S | C
-Paladin | D | A | C | | B
-Knight | D | A | A |
-Sword Master | C | C | C | S
-Mounted Knight | S | C | C
-Jouster | S | D | D | D
-Rogue | B | D | | A
-Assassin | B | D | A | C
-Blade Dancer | A | D | D | A
-Trickster | B | C | C | C
+[[Warrior|[Design] Class: Warrior]] | C | B | S
+[[Guard|[Design] Class: Guard]] | D | A | B
+[[Royal Guard|[Design] Class: Royal Guard]] | D | S | C
+[[Paladin|[Design] Class: Paladin]] | D | A | C | | B
+[[Knight|[Design] Class: Knight]] | D | A | A |
+[[Sword Master|[Design] Class: Sword Master]] | C | C | C | S
+[[Mounted Knight|[Design] Class: Mounted Knight]] | S | C | C
+[[Jouster|[Design] Class: Jouster]] | S | D | D | D
+[[Rogue|[Design] Class: Rogue]] | B | D | | A
+[[Assassin|[Design] Class: Assassin]] | B | D | A | C
+[[Blade Dancer|[Design] Class: Blade Dancer]] | A | D | D | A
+[[Trickster|[Design] Class: Trickster]] | B | C | C | C
