@@ -1,5 +1,5 @@
 # Royal Guard
-_Core defensive unit_
+_Ultimate defensive unit_
 ***
 ## Weapon
 [[Sword|[Design]-Weapons#sword]]
