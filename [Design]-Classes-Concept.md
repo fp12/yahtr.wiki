@@ -1,4 +1,4 @@
-Below is a table of all classes with their [[concepts|Design:-Combat-Concepts]].
+Below is a table of all classes with their [[concepts|[Design]-Combat-Concepts]].
 The rank is meant for a hint for their strengths, but not ranks for concrete skills.
 
 Ex: The warrior should be the best if you seek single hit power. That said, his shield potential is average, and has no multi hits skills.
