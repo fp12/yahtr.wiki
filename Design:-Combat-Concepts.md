@@ -36,6 +36,7 @@ _Potential for a unit to deal damage on multiple ennemies_
 ### Weapons
 * Daggers (diagonals)
 * Spear (front)
+
 ### Skills
 * Blade dance
 * Charge
