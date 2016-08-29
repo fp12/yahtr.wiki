@@ -2,7 +2,7 @@
 _Base fighter with best single hit skills_
 ***
 ## Weapon
-[[Sword|Design:-Weapons#sword]]
+[[Sword|[Design]-Weapons#sword]]
 ## Shield
 ```
     --- 2 ---
@@ -15,4 +15,4 @@ _Base fighter with best single hit skills_
     --- 0 ---
 ```
 ## Skills
-[[Bash|Design:-Skills:-Bash]]
+[[Bash|[Design]-Skills:-Bash]]
