@@ -1,23 +1,23 @@
-[[Classes Concept|Design:-Classes-Concept]]: classes strengths and combat concepts.
+[[Classes Concept|[Design]-Classes-Concept]]: classes strengths and combat concepts.
 
 Details on classes + evolution tree:
 
-[[Warrior|Design:-Warrior]]
-> [[Guard|Design:-Guard]]
->> [[Royal Guard|Design:-Royal-Guard]]
+[[Warrior|[Design]-Class:-Warrior]]
+> [[Guard|[Design]-Class:-Guard]]
+>> [[Royal Guard|[Design]-Class:-Royal-Guard]]
 
->> [[Paladin|Design:-Paladin]]
+>> [[Paladin|[Design]-Class:-Paladin]]
 
-> [[Knight|Design:-Knight]]
->> [[Sword Master|Design:-Sword-Master]]
+> [[Knight|[Design]-Class:-Knight]]
+>> [[Sword Master|[Design]-Class:-Sword-Master]]
 
->> [[Mounted Knight|Design:-Mounted-Knight]]
+>> [[Mounted Knight|[Design]-Class:-Mounted-Knight]]
 
-> [[Jouster|Design:-Jouster]]
+> [[Jouster|[Design]-Class:-Jouster]]
 
-[[Rogue|Design:-Rogue]]
-> [[Assassin|Design:-Assassin]]
->> [[Blade Dancer|Design:-Blade-Dancer]]
+[[Rogue|[Design]-Class:-Rogue]]
+> [[Assassin|[Design]-Class:-Assassin]]
+>> [[Blade Dancer|[Design]-Class:-Blade-Dancer]]
 
-> [[Trickster|Design:-Trickster]]
+> [[Trickster|[Design]-Class:-Trickster]]
 
