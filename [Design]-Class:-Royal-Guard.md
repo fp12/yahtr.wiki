@@ -2,7 +2,7 @@
 _Ultimate defensive unit_
 ***
 ## Move
-| Free | 4 units
+| Free | 3 units
 | ---- | ----
 
 ## Weapon
