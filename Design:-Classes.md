@@ -1,4 +1,4 @@
-Below is a table of all classes with their concepts.
+Below is a table of all classes with their [[concepts|Design:-Combat-Concepts]].
 The rank is meant for a hint for their strengths, but not ranks for concrete skills.
 
 Ex: The warrior should be the best if you seek single hit power. That said, his shield potential is average, and has no multi hits skills.
@@ -7,7 +7,7 @@ Also, same ranks in this table doesn't mean classes should have the same skills 
 
 > **5** Ranks: S > A > B > C > D
 
-Units | Move | Shield | Single Hit | Multi Hits | Heal
+Units | [[Move|Design:-Combat-Concepts#move]] | [[Shield|Design:-Combat-Concepts#shield]] | [[Single Hit|Design:-Combat-Concepts#single-hit]] | [[Multi Hits|Design:-Combat-Concepts#multi-hits]] | [[Heal|Design:-Combat-Concepts#heal]]
 ----- | ---- | ------ | ---------- | ---------- | ---- 
 Warrior | C | B | S
 Guard | D | A | B
