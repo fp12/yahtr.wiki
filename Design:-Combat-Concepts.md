@@ -31,7 +31,7 @@ _Potential for a unit to deal damage on unique ennemies_
 * ...
 
 ___
-# Multi Hit
+# Multi Hits
 _Potential for a unit to deal damage on multiple ennemies_
 ### Weapons
 * Daggers (diagonals)
