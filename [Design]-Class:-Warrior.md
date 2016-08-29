@@ -15,4 +15,4 @@ _Base fighter with best single hit skills_
     --- 0 ---
 ```
 ## Skills
-[[Bash|[Design]-Skills:-Bash]]
+[[Bash|[Design]-Skill:-Bash]]
