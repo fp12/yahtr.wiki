@@ -1,1 +1,1 @@
-[Classes](DocsClasses)
+[Classes](Design:-Classes)
