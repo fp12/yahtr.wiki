@@ -1,6 +1,9 @@
 # Warrior
 _Base fighter with best single hit skills_
 ***
+## Move
+| Free | 4 units
+| ---- | ----
 ## Weapon
 | Name | Rank
 | ---- | ----
