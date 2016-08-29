@@ -2,7 +2,9 @@
 _Ultimate defensive unit_
 ***
 ## Weapon
-[[Sword|[Design]-Weapons#sword]]
+| Name | Rank
+| ---- | ----
+| [[Sword|[Design]-Weapons#sword]] | B
 
 ## Shield
 ```
@@ -16,5 +18,7 @@ _Ultimate defensive unit_
     --- 1 ---
 ```
 ## Skills
-[[Bash|[Design] Skill: Bash]]
-[[Shields Up|[Design] Skill: Shields Up]]
+| Name | Rank
+| ---- | ----
+| [[Bash|[Design] Skill: Bash]] | B
+| [[Shields Up|[Design] Skill: Shields Up]] | S
