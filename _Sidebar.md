@@ -1,4 +1,4 @@
-Classes: [[Warrior|[Design] Class: Warrior]], [[Guard|[Design] Class: Guard]], [[Royal Guard|[Design] Class: Royal Guard]], [[Paladin|[Design] Class: Paladin]], [[Knight|[Design] Class: Knight]], [[Sword Master|[Design] Class: Sword Master]], [[Mounted Knight|[Design] Class: Mounted Knight]], [[Jouster|[Design] Class: Jouster]], [[Rogue|[Design] Class: Rogue]],  [[Assassin|[Design] Class: Assassin]], [[Blade Dancer|[Design] Class: Blade Dancer]], [[Trickster|[Design] Class: Trickster]], 
+[[Classes|[Design] Classes]]: [[Warrior|[Design] Class: Warrior]], [[Guard|[Design] Class: Guard]], [[Royal Guard|[Design] Class: Royal Guard]], [[Paladin|[Design] Class: Paladin]], [[Knight|[Design] Class: Knight]], [[Sword Master|[Design] Class: Sword Master]], [[Mounted Knight|[Design] Class: Mounted Knight]], [[Jouster|[Design] Class: Jouster]], [[Rogue|[Design] Class: Rogue]],  [[Assassin|[Design] Class: Assassin]], [[Blade Dancer|[Design] Class: Blade Dancer]], [[Trickster|[Design] Class: Trickster]], 
 
 [[Sword|[Design] Weapons#sword]] Skills: [[Bash|[Design] Skill: Bash]]
 
