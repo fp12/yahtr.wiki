@@ -1,9 +1,14 @@
 # Warrior
 _Base fighter with best single hit skills_
 ***
-## Move
-| Free | 4 units
+## Stats
+| Name | Value
 | ---- | ----
+| Move | 4
+| Initiative | 10
+| Speed | 10
+| Health | 10
+
 ## Weapon
 | Name | Rank
 | ---- | ----
