@@ -5,6 +5,10 @@ For simplicity, if a unit owns a weapon, it will get all the skills related to t
 _Basic weapon for close range warriors_
 ## Skills
 * Sword
+
+| Type | base | dest 
+| ---- | ---- | ----
+| H | 0,0 | 0,1
 ```
     --- ^ ---
   /           \
@@ -20,6 +24,11 @@ ___
 _Two small blades for hit & run strategies_
 ## Skills
 * Daggers
+
+| Type | base | dest 
+| ---- | ---- | ----
+| H | 0,0 | 1,0
+| H | 0,0 | -1,0
 ```
     ---------
   /           \
@@ -35,6 +44,11 @@ ___
 _Thrust weapon with some range_
 ## Skills
 * Spear
+
+| Type | base | dest 
+| ---- | ---- | ----
+| H | 0,0 | 1,0
+| H | 0,0 | 2,0
 ```
         ^
     ----2----
